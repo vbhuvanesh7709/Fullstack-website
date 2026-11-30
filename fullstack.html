@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>UFC</title>
+    <meta charset="UTF-8">
+<style>
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: white;
+
+    background:
+        linear-gradient(
+            to right,
+            rgba(20, 10, 5, 0.35),
+            rgba(0, 0, 0, 0.1)
+        ),
+        url("background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+header {
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+
+header h2 {
+    color: red;
+    font-size: 25px;
+}
+
+header a {
+    color: white;
+    font-size: 14px;
+}
+
+
+    a {
+        color: white;
+    }
+
+     table, th, td {
+        border: 1px solid white;
+        border-collapse: collapse;
+    }
+
+     .quote-box {
+         width: fit-content;
+         max-width: calc(100% - 2rem);
+         margin: 0;
+         padding: .5rem 1rem;
+         background: rgba(0, 0, 0, .45);
+     }
+
+     .quote-box p {
+         margin: .5rem 0;
+     }
+
+    .today-news {
+        float: right;
+        width: 240px;
+        margin: 0 1rem 1rem;
+        padding: 1rem;
+        border: 1px solid white;
+        background: rgba(0, 0, 0, .8);
+    }
+
+    .today-news img {
+        width: 100%;
+        height: auto;
+    }
+
+    .moving-poster {
+        display: block;
+        width: 100px;
+        height: 100px;
+        object-fit: contain;
+        animation: move-left-to-right 12s linear infinite;
+    }
+
+
+    .dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: black;
+  min-width: 130px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+</style>
+</head>
+<body>
+
+ 
+<header>
+    <h1>FIGHTREALM</h1>
+
+    <a href="#">HOME</a> 
+    <a href="#fighters">FIGHTERS</a> 
+    <a href="#events">EVENTS</a>
+    <a href="#news">NEWS</a> 
+    <a href="#">LOG IN</a> 
+    
+
+</header>
+<section>
+    <h2>Contact</h2>
+    <p>Email: fightrealmn@info.com</p>
+
+</section>
+
+    <a href="https://www.ufc.com/" target="_blank">UFC</a><br> 
+   
+    <main>
+        <aside class="today-news">
+            <h2>Today's News</h2>
+            <img src="fighter-news.png" alt="Memorial portrait of Allan Nascimento">
+            <p>In memory of Allan Nascimento (1991–2026).</p>
+        </aside>
+
+        <p><b><u>Top 5 All-time UFC fighers</u></b></p>
+        <ol>
+            <li>Jon Jones</li>
+            <li>Khabib Nurmagomedov</li>
+            <li>Conor McGregor</li>
+            <li>Ilia toporia</li>
+        <li>Charles Oliveira</li>   
+     </ol>
+       <br><br>
+
+
+     <p><b><u>Upcoming UFC events</u></b></p><br>
+     <table>
+        <thead>
+            <tr>
+                <th>Rivals</th>
+                <th>Date</th>
+                <th>Venue</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>RenatoMoicano Vs Tom Nolan</td>
+                <td>October 15, 2022</td>
+                <td>TD Garden, Boston</td>
+            </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td>RandyBrown Vs JacobSmith</td>
+                    <td>November 12, 2022</td>
+                    <td>Madison Square Garden, New York</td>
+                </tr>
+            </tfoot>
+        </table>
+
+      <br><br><br>
+    
+<br><br>
+
+
+<label for="event">Select an event:</label><br>
+<select id="event" name="event">
+    <option value="">Click Here</option>
+    <option value="renato_vs_tom">Renato Moicano Vs Tom Nolan</option>
+    <option value="randy_vs_jacob">Randy Brown Vs Jacob Smith</option>
+</select>
+<label>
+    <input type="checkbox" name="notify">
+        Notify me about this event
+    </input>
+</label>
+<br><br>
+
+<a href="https://www.ufc.com/tickets">CLICK HERE TO BUY TICKETS</a>
+
+<br><br>
+
+</form>
+     <br><br><br>
+
+        <fieldset class="quote-box">
+            <legend>Today Quote</legend>
+            <p>"The more you sweat in practice, the less you bleed in battle." - Richard Marcinko</p>
+        </fieldset>
+
+
+        <br><br><br>
+    </main>
+
+   <section id="results">
+    <h2>Recent Match Results</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Match</th>
+                <th>Event</th>
+                <th>Winner</th>
+                <th>Result</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Navajo Stirling vsJiří Procházka</td>
+                <td>UFC Fight Night</td>
+                <td>Navajo Stirling</td>
+                <td>KO (right hook, Round 2)</td>
+            </tr>
+            <tr>
+                <td>Ciryl Gane vs  Josh Hokit</td>
+                <td>UFC 334</td>
+                <td>Ciryl Gane</td>
+                <td>Submission (rear-naked choke, Round 4)</td>
+            </tr>
+            <tr>
+                <td>Johnny Walker vs Waldo Cortes Acosta</td>
+                <td>UFC Fight Night</td>
+                <td>Johnny Walker</td>
+                <td>Decision (Unanimous)</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<br><br><br>
+
+
+<form style="border: 2px solid white; padding: 20px;">
+    <label for="email">Email:</label>
+    <input type="email" id="email" placeholder="Enter your email" name="email" required>
+    
+    <br><br>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" placeholder="Enter your password" name="password" required>
+</form>
+</html>
